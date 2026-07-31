@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vox Video Prompt Workflow"
+  short_description: "Create Vox paper-collage video prompt projects"
+  default_prompt: "Use $vox-video-prompt-workflow to turn my narration into a complete Vox-style storyboard and prompt workflow."
